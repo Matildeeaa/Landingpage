@@ -12,7 +12,7 @@
 </head>
 
 
-<body>
+
  
 <!--Siden starter her-->
 <header>
@@ -62,7 +62,7 @@
 </div>
 </header>
 
-
+<main> 
 <main class="landingpage">
 
 <section class="hero" aria-labelledby="hero-title">
@@ -112,8 +112,9 @@
 
     
 <!-- Produktkarussel -->
+ 
 <section class="produkt-carousel" aria-label="Produktets funktioner">
-
+    <h1> MEGET MERE END BARE GOD LYD </h1>
     <ul class="carousel-spor">
 
         <li class="carousel-slide">
@@ -246,11 +247,179 @@
     </ul>
 
 </section>
+
+<!--vælg din stemning sektion-->
+<section class="stemning-sektion"> <!-- opretter en selvstændig sektion, som samler indhold der hører tematisk sammen-->
+<figure class="stemning-billede"> <!-- figure indrammer visuelt indhold, som billeder. højtaleren er her et selvstændigt visuelt element -->
+    <img
+        id="hoejtaler-billede"
+        src="images/chill.svg"
+        alt="Lumina One højttaler der lyser chill"
+    > <!-- id giver elementet en unik identitet, src fortæller browseren hvor billedet er placeret, alt fortæller beskrivelsen af billedet -->
+</figure>
+
+<article class="stemning-indhold">
+
+    <p class="stemning-overtekst">SKAB DIN STEMNING</p>
+
+    <h2 id="stemning-titel">
+        Lyd, der passer<br>til øjeblikket
+    </h2>
+
+    <p class="stemning-tekst">
+        Lumina Audio One kombinerer kraftfuld lyd med indbygget
+        stemningslys. Vælg mellem Sunset, Chill og Party, og
+        tilpas lyset efter musikken, tidspunktet eller stemningen.
+        Med den tilhørende app kan du nemt styre både musik og lys.
+    </p>
+      <nav class="farve-valg" aria-label="Vælg højttalerfarve"> <!-- nav bruges til navigation, de tre valgmuligheder bliver grupperet så brugeren kan navigere mellem højtalerens forskellige lysfunktioner -->   
+  <button
+    type="button"
+    class="farve-knap aktiv"
+    data-image="images/chill.svg"
+    aria-label="Vælg cremefarvet højttaler"
+    aria-pressed="true"
+    style="--farve: #FFF0DF;">
+</button> <!-- button opretter en klikbar knap -->
+
+<button
+    type="button"
+    class="farve-knap"
+    data-image="images/sunset.svg"
+    aria-label="Vælg sandfarvet højttaler"
+    aria-pressed="false"
+    style="--farve: #F3CBAA;">
+</button>
+
+<button
+    type="button"
+    class="farve-knap"
+    data-image="images/grønt lys.svg"
+    aria-label="Vælg grøn højttaler"
+    aria-pressed="false"
+    style="--farve: #8FEF91;">
+</button>
+
+    </nav>
+
+</article>
+</section>
+
+
+<section class="oplevelser-sektion">
+    <h2>HVOR SOM HELST, NÅR SOM HELST</h2>
+
+ <article class="oplevelse">
+     <figure>
+        <img src="images/yoga.svg"
+          alt="Lumina One til yoga">
+     </figure>
+        <a href="#" class="oplevelse-knap">TIL YOGA</a>
+ </article>
+
+ <article class="oplevelse">
+    <figure>
+         <img src="images/på tur.svg"
+         alt="Lumina One på tur">
+    </figure>
+        <a href="#" class="oplevelse-knap">PÅ TUR</a>
+ </article>
+
+    <article class="oplevelse">
+        <figure>
+            <img src="images/alt slags vejr.svg"
+                 alt="Lumina One i al slags vejr">
+        </figure>
+        <a href="#" class="oplevelse-knap">I ALT SLAGS VEJR</a>
+    </article>
+
+</section>
+
+
+
+<section class="benefits" aria-labelledby="benefits-heading">
+
+    <h2 id="benefits-heading">FORDELE VED LUMINA AUDIO</h2>
+
+    <ul class="benefits-list">
+    </ul>
+
+</section>
+
+<ul class="benefits-list" aria-label="Lumina Audios fordele">
+
+    <li>
+    <article class="benefit-card">
+        <span class="benefit-icon" aria-hidden="true">☆</span>
+         <h3>Trustpilot</h3>
+        <p>
+        Læs, hvad andre synes om Lumina Audio,
+        og få et indblik i deres oplevelse med
+        vores produkter og service.
+        </p>
+        <a href="trustpilot.html">Læs mere!</a>
+        </article>
+        </li>
+
+        <li>
+            <article class="benefit-card">
+                <span class="benefit-icon" aria-hidden="true">ⓘ</span>
+                <h3>Studierabat</h3>
+                <p>
+                    Hos Lumina Audio får du altid 15%
+                    studierabat, så du kan nyde god lyd
+                    til en endnu bedre pris.
+                </p>
+                <a href="studierabat.html">Læs mere!</a>
+            </article>
+        </li>
+
+        <li>
+            <article class="benefit-card">
+                <span class="benefit-icon" aria-hidden="true">♧</span>
+                <h3>Fleksibel levering</h3>
+                <p>
+                    Få din LUMINA Audio leveret på kun 2–3
+                    hverdage, eller vælg nem afhentning med
+                    praktiske pickup-muligheder i hele Danmark.
+                </p>
+                <a href="levering.html">Læs mere!</a>
+            </article>
+        </li>
+
+        <li>
+            <article class="benefit-card">
+                <span class="benefit-icon" aria-hidden="true">♢</span>
+                <h3>Tilfredshedsgaranti</h3>
+                <p>
+                    Hos LUMINA Audio tilbyder vi 100%
+                    tilfredshedsgaranti, så du kan handle
+                    trygt og finde den højtaler, der passer til dig.
+                </p>
+                <a href="tilfredshed.html">Læs mere!</a>
+            </article>
+        </li>
+
+        <li>
+            <article class="benefit-card">
+                <span class="benefit-icon" aria-hidden="true">ᛒ</span>
+                <h3>App</h3>
+                <p>
+                    Blend din playliste med vennernes via
+                    Social Connect. Download LUMINA-appen
+                    i App Store, og del musikken.
+                </p>
+                <a href="app.html">Læs mere!</a>
+            </article>
+        </li>
+
+    </ul>
+
+</section>
 </main>
 
 
 
   
  <script src="script.js"></script>
-</body>
 </html>
