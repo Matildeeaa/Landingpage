@@ -1,0 +1,510 @@
+*{box-sizing: border-box;}
+
+/*Får siden til at scrolle smooth ned ved tryk af link*/
+html{
+scroll-behavior: smooth;
+}
+
+@media (max-width: 768px){
+}
+
+/*farvepalette*/
+:root{
+    --background:#F8F6F0;
+    --nav-background:#67513F;
+    --border-color:#e7dbc7;
+  
+}
+
+header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 30px;
+    box-sizing: border-box;
+    min-height: 120px;
+    background-color: var(--nav-background);
+    min-height: 140px;
+}
+
+.logo {
+    position: relative;
+    top: 30;
+    left: 0;
+    z-index: 101;
+    flex-shrink: 0;
+}
+/*Styrer logoets størrelse */
+.logo img {
+    width: 60px;
+    height: auto;
+    margin-top: 0;
+    display: block;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 50px;
+    margin-left: auto;
+    position: relative;
+    top: 30px;
+}
+/* styrrer afstanden mellem hvert link i hele navigationsbaren */
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    white-space: nowrap;
+    transform: translateX(-80px);
+}
+
+/*styrre hvert enkel link*/
+.nav-links a {
+    display: block;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #E9E1D5 !important;
+    font-size: 18px;
+}
+
+/* !important gør, at denne farve får højere prioritet end de andre farver, der eventuelt er sat på links.
+header .nav-links a {
+    color: #E9E1D5 !important;
+}
+
+.nav-ikoner svg {
+    display: block;
+    width: 22px;
+    height: 22px;
+    color: #E9E1D5;
+    stroke: "#E9E1D5";
+}
+
+/* Sørge for at ikonerne ligger på en vandret række */
+.nav-ikoner > div {
+    position: static;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Sørge for at ikonerne ligger på en vandret række */
+.nav-ikoner svg {
+    display: block;
+    width: 22px;
+    height: 22px;
+    color: #E9E1D5
+}
+
+/* placering af logoet i navigationsbaren*/
+.logo{
+    position: relative;
+    top: 20px;
+    left: 0;
+    z-index: 101;
+    align-self: center;
+    justify-self: start;
+}
+
+/*Styling af links inde i vores navigationsbar*/
+nav a{
+    color:#4b3b2a;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.5rem;
+    word-spacing: 1.5em;
+    display: flex; 
+}
+
+.nav-links a {
+    display: inline-block;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #4b3b2e;
+    font-size: 18px;
+}
+
+/* Fjerner individuel positionering af ikonerne */
+.nav-ikoner img,
+.nav-ikoner svg,
+.nav-ikoner a {
+    position: static;
+    display: inline-flex;
+    flex-shrink: 0;
+    transform: none;
+    margin: 0;
+}
+
+
+
+body{
+background-color: var(--background);
+margin:0;
+}
+
+.bed-stjerner{
+    width:100px;
+    height:auto;
+    margin-top:30px;
+}
+
+/* Landingpage */
+.landingpage {
+    max-width: 18000px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/* HERO SEKTION */
+.hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 650px;
+    overflow: hidden;
+    background: #F8F6F0;
+}
+
+/* Billedet fylder hele sektionen */
+.hero-billede {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    z-index: 0;
+}
+
+.hero-billede img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
+/* Teksten placeres oven på billedet */
+.hero-indhold {
+    position: relative;
+    z-index: 2;
+    width: 50%;
+    max-width: 600px;
+    padding: 60px;
+    color: #F8F6F0;
+}
+
+/* Knapper */
+.hero-knapper {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.knap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.knap-primær {
+    background: #E9E1D5;
+}
+
+.knap-sekundær {
+    border: 1px solid #E9E1D5;
+    color: #E9E1D5;
+}
+
+/* Produkt information */
+.produkt-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background: #E9E1D5 !important;
+    width: 100%;
+    margin: 0;
+    margin-top: 0;
+    box-sizing: border-box;
+    box-shadow: none;
+}
+
+/* Teksterne i venstre side */
+.produkt-info header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1px;
+    background: transparent;
+}
+
+/* Overskriften */
+.produkt-info h2 {
+    text-align: left;
+    margin: 0;
+}
+
+/* Prisen i højre side */
+.produkt-info .produkt-pris {
+    text-align: right;
+    margin: 3;
+    font-size: 30px;
+}
+
+/*hvert enkelt produktboks*/
+.lille-boks{
+    text-decoration: none;
+    color: var(--text-color);
+    font-family: 'Montserrat', sans-serif;
+    background-color: #F4F3F0;
+    width:350px;
+    border:none;
+    display:flex;
+    justify-content:center;
+    box-sizing:border-box;
+    gap:0.5px;
+    flex-direction: column;
+    gap: 0.6rem;
+    text-align: left;
+}
+
+/*selve overskriften*/
+.kollektioner-titel{
+    color:var(--text-color);
+    font-family: 'Montserrat', sans-serif;
+    font-size:1.5rem;
+    letter-spacing:3px;
+    text-align: center;                                                                                                                                                                                                                                                                                                                                                                                       
+    margin: 0;
+    font-weight:300;
+    margin-bottom:0;
+}
+
+/* Carousel */
+.produkt-carousel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.carousel-spor {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+
+    width: 96%;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.carousel-spor::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-slide {
+    flex: 0 0 100%;
+    min-width: 0;
+    scroll-snap-align: start;
+}
+
+.carousel-slide figure {
+    width: 100%;
+    margin: 0;
+}
+
+.carousel-slide img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* Pile */
+/* Navigation under billedet */
+.carousel-pil {
+    position: static;
+    transform: none;
+    border: 1px solid #D5D0C6;
+    background: transparent;
+    color: #333;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+}
+
+.carousel-pil:hover {
+    background: #E9E1D5;
+}
+
+.produkt-carousel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.carousel-kontroller {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.carousel-spor {
+    width: 100%;
+}
+
+.carousel-forrige,
+.carousel-naeste {
+    position: static;
+}
+
+/* APP INTRO SEKTION */
+
+.app-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 7%;
+
+    width: 96%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 70px 0;
+}
+
+/* BILLEDE VENSTRE */
+
+.app-billede {
+    margin: 0;
+    width: 100%;
+}
+
+.app-billede img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* TEKST HØJRE */
+
+.app-indhold {
+    width: 100%;
+}
+
+.app-indhold h2 {
+    font-size: 32px;
+    font-weight: 400;
+    margin: 0 0 30px;
+}
+
+.app-indhold p {
+    font-size: 23px;
+    line-height: 1.7;
+    margin: 0 0 28px;
+}
+
+.app-indhold h3 {
+    font-size: 25px;
+    line-height: 1.55;
+    font-weight: 600;
+    margin: 0 0 28px;
+}
+
+/* DOWNLOAD KNAP */
+
+.app-knap {
+    display: inline-block;
+    background: #715B48;
+    color: #F8F6F0;
+    text-decoration: none;
+    font-size: 21px;
+    padding: 24px 65px;
+    border-radius: 9px;
+    box-shadow: 0 4px 5px rgba(0,0,0,0.2);
+    transition: background 0.3s ease;
+}
+
+.app-knap:hover {
+    background: #574333;
+}
+
+/* APP FUNKTIONER */
+
+.app-funktioner {
+    width: 96%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 20px 0 70px;
+}
+
+.app-funktioner-liste {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3.5%;
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* DE TRE BOKSE */
+
+.app-kort {
+    background: #E9E3D8;
+    border-radius: 17px;
+    padding: 25px;
+    min-height: 230px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* IKONER */
+
+.app-kort img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+/* OVERSKRIFTER */
+
+.app-kort h3 {
+    font-size: 19px;
+    font-weight: 400;
+    margin: 0 0 10px;
+}
+
+/* TEKST */
+.app-kort p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+}
