@@ -863,6 +863,13 @@ margin:0;
     margin-bottom: 15px;
 }
 
+.benefit-icon-truck {
+    width: 52px;
+    height: 40px;
+    color: #3f3e39;
+    flex-shrink: 0;
+}
+
 /* Overskrifter */
 .benefit-card h3 {
     font-size: 19px;
@@ -925,6 +932,79 @@ margin:0;
     .landingpage {
         padding: 0 20px;
     }
+}
+
+
+
+/* FOOTER */
+
+.site-footer {
+    width: 92%;
+    margin: 60px auto 0;
+    padding: 35px 8% 20px;
+    background-color: #66513f;
+    color: #f5f0e8;
+}
+
+/* Logo */
+
+.footer-logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.footer-logo img {
+    width: 220px;
+    height: auto;
+}
+
+/* Vandrette linjer */
+
+.footer-line {
+    border: none;
+    border-top: 1px solid #c9bbaa;
+    margin: 25px 0 35px;
+}
+
+/* Navigation */
+
+.footer-navigation {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin: 0;
+}
+
+/* Overskrifter */
+
+.footer-navigation h2 {
+    font-size: 15px;
+    font-weight: normal;
+    margin: 0 0 5px;
+}
+
+/* Links */
+
+.footer-navigation ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-navigation li {
+    margin-bottom: 5px;
+}
+
+.footer-navigation a {
+    color: #e2d9ce;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-navigation a:hover {
+    color: white;
+    text-decoration: underline;
 }
 
 
