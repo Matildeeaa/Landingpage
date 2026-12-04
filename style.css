@@ -83,7 +83,7 @@ header {
     font-size: 18px;
 }
 
-/* !important gør, at denne farve får højere prioritet end de andre farver, der eventuelt er sat på links.
+/* !important gør, at denne farve får højere prioritet end de andre farver, der eventuelt er sat på links. */
 header .nav-links a {
     color: #E9E1D5 !important;
 }
@@ -110,6 +110,12 @@ header .nav-links a {
     width: 22px;
     height: 22px;
     color: #E9E1D5
+}
+
+/* Gør alle ikoner i headeren lyse — ikke kun søgeikonet. */
+header .header-right svg {
+    color: #E9E1D5;
+    stroke: currentColor;
 }
 
 /* placering af logoet i navigationsbaren*/
@@ -159,9 +165,11 @@ margin:0;
 
 /* Landingpage */
 .landingpage {
-    max-width: 18000px;
+    width: 100%;
+    max-width: 1600px;
     margin: 0 auto;
-    padding: 0;
+    padding: 0 60px;
+    box-sizing: border-box;
 }
 
 /* HERO SEKTION */
@@ -588,8 +596,8 @@ margin:0;
 }
 
 .farve-knap {
-    width: 125px;
-    height: 125px;
+    width: 110px;
+    height: 110px;
     border-radius: 50%;
     background: var(--farve);
     border: 5px solid transparent;
@@ -669,8 +677,8 @@ margin:0;
 }
 
 .farve-knap {
-    width: 125px;
-    height: 125px;
+    width: 110px;
+    height: 110px;
     border-radius: 50%;
     background: var(--farve);
     border: 5px solid transparent;
@@ -745,8 +753,8 @@ margin:0;
 }
 
 .farve-knap {
-    width: 125px;
-    height: 125px;
+    width: 110px;
+    height: 110px;
     border-radius: 50%;
     background: var(--farve);
     border: 5px solid transparent;
@@ -911,6 +919,12 @@ margin:0;
 .carousel-navigation button:hover {
     background: #292720;
     color: white;
+}
+
+@media (max-width: 768px) {
+    .landingpage {
+        padding: 0 20px;
+    }
 }
 
 

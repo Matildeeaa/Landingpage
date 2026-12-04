@@ -47,16 +47,3 @@ farveKnapper.forEach(knap => {
 
 });
 
-nextButton.addEventListener("click", () => {
-    benefitsList.scrollBy({
-        left: 293,
-        behavior: "smooth"
-    });
-});
-
-prevButton.addEventListener("click", () => {
-    benefitsList.scrollBy({
-        left: -293,
-        behavior: "smooth"
-    });
-});
