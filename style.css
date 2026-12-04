@@ -309,7 +309,7 @@ margin:0;
 
 }
 .produkt-carousel h1 {
-    text-align: left; !important;
+    text-align: left !important;
     margin-top: 165px;
     margin-bottom: 10px;
     padding-left: 0;
@@ -811,8 +811,6 @@ margin:0;
     border-radius: 5px;
     z-index: 1;
 }
-
-
 
 /* Carousel */
 .benefits-list {
