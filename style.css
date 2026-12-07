@@ -12,14 +12,7 @@ main {
     padding: 0 60px;
 }
 
-@media (max-width: 768px) {
-    main {
-        padding: 0 20px;
-    }
-}
-
-
-/*farvepalette*/
+/*farvepalette til hjemmesiden */
 :root{
     --background:#F8F6F0;
     --nav-background:#67513F;
@@ -27,6 +20,7 @@ main {
   
 }
 
+/* Navigationsbar */
 header {
     position: relative;
     display: flex;
@@ -40,6 +34,7 @@ header {
     min-height: 140px;
 }
 
+/* placering af logoet i navigationsbaren*/
 .logo {
     position: relative;
     top: 30;
@@ -47,6 +42,7 @@ header {
     z-index: 101;
     flex-shrink: 0;
 }
+
 /*Styrer logoets størrelse */
 .logo img {
     width: 60px;
@@ -55,6 +51,7 @@ header {
     display: block;
 }
 
+/* placering af links og ikoner i navigationsbaren*/
 .header-right {
     display: flex;
     align-items: center;
@@ -64,6 +61,7 @@ header {
     position: relative;
     top: 30px;
 }
+
 /* styrrer afstanden mellem hvert link i hele navigationsbaren */
 .nav-links {
     display: flex;
@@ -88,6 +86,7 @@ header .nav-links a {
     color: #E9E1D5 !important;
 }
 
+/* Sørge for at ikonerne ligger på en vandret række */
 .nav-ikoner svg {
     display: block;
     width: 22px;
@@ -172,18 +171,20 @@ margin:0;
     box-sizing: border-box;
 }
 
-/* HERO SEKTION */
+/* Hero sektion */
 .hero {
     position: relative;
     display: flex;
     align-items: center;
     width: 100%;
     min-height: 650px;
+    margin-top: 40px;
+    margin-bottom: 0;
     overflow: hidden;
     background: #F8F6F0;
 }
 
-/* Billedet fylder hele sektionen */
+/* styre billedets container, hvor det skal være */
 .hero-billede {
     position: absolute;
     inset: 0;
@@ -193,10 +194,11 @@ margin:0;
     z-index: 0;
 }
 
+/* styrre selve billedet og hvordan det fylder containeren. da skal billedet skal fylde hele side, er det smart at putte den i en container, så billedet ikke bliver strukket eller forstørret */
 .hero-billede img {
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    object-fit: cover;
     object-position: center;
     display: block;
 }
@@ -211,13 +213,19 @@ margin:0;
     color: #F8F6F0;
 }
 
-/* Knapper */
+/* Knapper, placering af knapper og hvordan de står i forhold til hinanden */
 .hero-knapper {
-    display: flex;
+    display: flex; /* Sørger for at knapperne ligger på en vandret række, altså ved siden af hinanden */
     gap: 15px;
     margin-top: 25px;
 }
 
+/* Fjerner den ekstra plads mellem ordene i knapperne */
+.hero-knapper a {
+    word-spacing: normal;
+}
+
+/* Styling af knapperne, bestemmer hvordan hver enkel knap ser ud */
 .knap {
     display: flex;
     align-items: center;
@@ -229,10 +237,12 @@ margin:0;
     border-radius: 4px;
 }
 
+/* Styling af primær knap, den vigtigste og mest væsentlige knap */
 .knap-primær {
     background: #E9E1D5;
 }
 
+/* Styling af sekundær knap, den mindre vigtige knap */
 .knap-sekundær {
     border: 1px solid #E9E1D5;
     color: #E9E1D5;
@@ -267,10 +277,10 @@ margin:0;
     margin: 0;
 }
 
-/* Prisen i højre side */
+/* Prisen i højre side, hero sektionen */
 .produkt-info .produkt-pris {
     text-align: right;
-    margin: 3;
+    margin: 3px 0;
     font-size: 30px;
 }
 
@@ -304,7 +314,7 @@ margin:0;
     margin-bottom:0;
 }
 
-/* Carousel */
+/* Carousel, styrre carouselsen overordnede placering */
 .produkt-carousel {
     display: flex;
     justify-content: center;
@@ -316,6 +326,8 @@ margin:0;
     padding: 0 60px;
 
 }
+
+/* Overskriften i carouselsen, meget mere end god lyd */
 .produkt-carousel h1 {
     text-align: left !important;
     margin-top: 165px;
@@ -323,6 +335,7 @@ margin:0;
     padding-left: 0;
 }
 
+/* den vigtigste del af carouselsen, selve billedet og hvordan det skal se ud */
 .carousel-spor {
     display: flex;
     list-style: none;
@@ -337,6 +350,7 @@ margin:0;
     margin: 0 auto;
 }
 
+/* Fjerner scrollbaren i carouselsen */
 .carousel-spor::-webkit-scrollbar {
     display: none;
 }
@@ -407,8 +421,7 @@ margin:0;
     position: static;
 }
 
-/* APP INTRO SEKTION */
-
+/* Præsentation af app sektion */
 .app-intro {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -421,8 +434,7 @@ margin:0;
     padding: 70px 0;
 }
 
-/* BILLEDE VENSTRE */
-
+/* billede venstre side af skærm*/
 .app-billede {
     margin: 0;
     width: 100%;
@@ -434,8 +446,7 @@ margin:0;
     height: auto;
 }
 
-/* TEKST HØJRE */
-
+/* Tekst højre side af skærm*/
 .app-indhold {
     width: 100%;
 }
@@ -459,8 +470,7 @@ margin:0;
     margin: 0 0 28px;
 }
 
-/* DOWNLOAD KNAP */
-
+/* Download app knap */
 .app-knap {
     display: inline-block;
     background: #715B48;
@@ -477,8 +487,7 @@ margin:0;
     background: #574333;
 }
 
-/* APP FUNKTIONER */
-
+/* App funktioner */
 .app-funktioner {
     width: 96%;
     max-width: 1500px;
@@ -486,6 +495,8 @@ margin:0;
     padding: 20px 0 70px;
 }
 
+/* Liste med de tre bokse, nem forbindelse, personlige playlister og lyd, som du vil have den */
+/* Gør det til et grid med tre kolonner og mellemrum imellem */
 .app-funktioner-liste {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -496,10 +507,9 @@ margin:0;
     margin: 0;
 }
 
-/* DE TRE BOKSE */
-
+/* boksene og deres indhold */
 .app-kort {
-    background: #E9E3D8;
+    background: #E9E3D8; /* baggrundsfarve på boksene */
     border-radius: 17px;
     padding: 25px;
     min-height: 230px;
@@ -509,8 +519,7 @@ margin:0;
     align-items: flex-start;
 }
 
-/* IKONER */
-
+/* ikonerne inde i boksene */
 .app-kort img {
     width: 42px;
     height: 42px;
@@ -518,24 +527,22 @@ margin:0;
     margin-bottom: 12px;
 }
 
-/* OVERSKRIFTER */
-
+/* overskrifter i boksene */
 .app-kort h3 {
     font-size: 19px;
     font-weight: 400;
     margin: 0 0 10px;
 }
 
-/* TEKST */
+/* tekst i boksene */
 .app-kort p {
     font-size: 16px;
     line-height: 1.5;
     margin: 0;
 }
 
-
-/* STEMNING SEKTION */
-
+/* Stemning sektion, højtalernes stemningslys */
+/* Opbygningen af sektionen, grid med to kolonner, billeder og tekst */
 .stemning-sektion {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -546,13 +553,13 @@ margin:0;
     margin: 100px auto;
 }
 
-/* BILLEDE */
-
+/* styrre containeren omkring billedet */
 .stemning-billede {
     width: 100%;
     margin: 0;
 }
 
+/* styrre selve billedet og hvordan det fylder containeren. da skal billedet skal fylde hele side, er det smart at putte den i en container, så billedet ikke bliver strukket eller forstørret */
 .stemning-billede img {
     display: block;
     width: 100%;
@@ -560,8 +567,7 @@ margin:0;
     border-radius: 20px;
 }
 
-/* TEKST */
-
+/* Tekst */
 .stemning-indhold {
     display: flex;
     flex-direction: column;
@@ -586,165 +592,7 @@ margin:0;
     margin: 0;
 }
 
-/* FARVEVÆLGER */
-
-.farve-valg {
-    display: flex;
-    align-items: center;
-    gap: 75px;
-    margin-top: 45px;
-}
-
-.farve-knap {
-    width: 110px;
-    height: 110px;
-    border-radius: 50%;
-    background: var(--farve);
-    border: 5px solid transparent;
-    cursor: pointer;
-    transition: all 0.25s ease;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
-}
-
-.farve-knap.aktiv {
-    border-color: #111;
-}
-
-.farve-knap:hover {
-    transform: scale(1.06);
-}
-
-
-/* STEMNING SEKTION */
-
-.stemning-sektion {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 55px;
-    width: 90%;
-    max-width: 1450px;
-    margin: 100px auto;
-}
-
-/* BILLEDE */
-
-.stemning-billede {
-    width: 100%;
-    margin: 0;
-}
-
-.stemning-billede img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 20px;
-}
-
-/* TEKST */
-
-.stemning-indhold {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
-.stemning-overtekst {
-    font-size: 19px;
-    margin-bottom: 15px;
-}
-
-.stemning-indhold h2 {
-    font-size: 32px;
-    font-weight: 400;
-    line-height: 1.2;
-    margin: 0 0 18px;
-}
-
-.stemning-tekst {
-    font-size: 19px;
-    line-height: 1.9;
-    margin: 0;
-}
-
-/* FARVEVÆLGER */
-
-.farve-valg {
-    display: flex;
-    align-items: center;
-    gap: 75px;
-    margin-top: 45px;
-}
-
-.farve-knap {
-    width: 110px;
-    height: 110px;
-    border-radius: 50%;
-    background: var(--farve);
-    border: 5px solid transparent;
-    cursor: pointer;
-    transition: all 0.25s ease;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
-}
-
-.farve-knap.aktiv {
-    border-color: #111;
-}
-
-.farve-knap:hover {
-    transform: scale(1.06);
-}
-
-/* STEMNING SEKTION */
-.stemning-sektion {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 55px;
-    width: 90%;
-    max-width: 1450px;
-    margin: 100px auto;
-}
-
-/* BILLEDE */
-.stemning-billede {
-    width: 100%;
-    margin: 0;
-}
-
-.stemning-billede img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 20px;
-}
-
-/* TEKST */
-.stemning-indhold {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
-.stemning-overtekst {
-    font-size: 19px;
-    margin-bottom: 15px;
-}
-
-.stemning-indhold h2 {
-    font-size: 32px;
-    font-weight: 400;
-    line-height: 1.2;
-    margin: 0 0 18px;
-}
-
-.stemning-tekst {
-    font-size: 19px;
-    line-height: 1.9;
-    margin: 0;
-}
-
-/* FARVEVÆLGER */
+/* Farvevælger */
 .farve-valg {
     display: flex;
     align-items: center;
@@ -771,7 +619,8 @@ margin:0;
     transform: scale(1.06);
 }
 
-
+/* hvor som helst, når som helst sektion, oplevelser med højtaleren */
+/* Opbygningen af sektionen, grid med tre kolonner, billeder og tekst */
 .oplevelser-sektion {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -781,6 +630,7 @@ margin:0;
     margin: 100px auto;
 }
 
+/* styrre overskriften i sektionen */
 .oplevelser-sektion h2 {
     grid-column: 1 / -1;
     font-size: 32px;
@@ -794,6 +644,7 @@ margin:0;
     min-width: 0;
 }
 
+/* et figure element, som indeholder billedet og teksten, det samler hermed billede og billedtekst */
 .oplevelse figure {
     margin: 0;
 }
@@ -820,7 +671,103 @@ margin:0;
     z-index: 1;
 }
 
-/* Carousel */
+/* valg af farve på højtaleren */
+.color-selector {
+  width: 85%;
+  max-width: 768px;
+  margin: 50px auto;
+  text-align: left;
+  font-family: Montserrat, sans-serif;
+}
+
+/* Overskrift og undertekst */
+.color-selector header {
+  background: transparent;
+  padding: 2;
+  min-height: 0;
+  display: block;
+
+}
+
+.color-selector h1 {
+  font-size: 22px;
+  font-weight: normal;
+  margin: 0;
+}
+
+.color-selector header p {
+  font-size: 20px;
+  margin: 0;
+}
+
+/* Højttalerbilledet */
+.speaker-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.89 / 1;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 16px;
+  border: none;
+}
+
+.speaker-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Farvenavnet */
+.color-selector h2 {
+  text-align: center;
+  font-size: 22px;
+  font-weight: normal;
+  margin: 16px 0;
+}
+
+/* Farvecirklerne */
+.color-options {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Alle farvecirkler */
+.farve {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Markering af valgt farve */
+.farve.active {
+  border: 3px solid black;
+}
+
+/* Baggrundsfarver */
+.rose {
+  background-color: #bf928b;
+}
+
+.lavender {
+  background-color: #a3979c;
+}
+
+.moonlight {
+  background-color: #e6e5dd;
+}
+
+.sage {
+  background-color: #9da890;
+}
+
+
+
+/* Carousel med benefitter, studierabat, hurtig levering osv */
 .benefits-list {
     display: flex;
     align-items: stretch;
@@ -928,30 +875,195 @@ margin:0;
     color: white;
 }
 
-@media (max-width: 768px) {
-    .landingpage {
-        padding: 0 20px;
-    }
+/* købsmuligheden i bunden af siden */
+/* Afsluttende produktsektion */
+.produkt-afslutning {
+    width: 96%;
+    max-width: 2000px;
+    margin: 60px auto;
+    background: transparent;
+}
+
+/* Produktbillede */
+.afslutning-billede {
+    width: 100%;
+    aspect-ratio: 4 / 1;
+    margin: 0;
+}
+
+.afslutning-billede img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Overskrift og køb */
+.afslutning-indhold {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 0;
+    gap: 24px;
+    padding: 28px 35px 0;
+    background: transparent;
+}
+
+/* Overskrift */
+.afslutning-indhold h2 {
+    font-size: 32px;
+    font-weight: 400;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+/* Pris og købsknap */
+.afslutning-køb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.produkt-pris {
+    background: #E9E1D5;
+    padding: 24px 65px;
+    border-radius: 12px;
+    font-size: 25px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.køb-knap {
+    background: #66503F;
+    color: white;
+    padding: 24px 100px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 22px;
+    white-space: nowrap;
 }
 
 
+/* LUMINA i den virkelige verden */
+.lumina-moments {
+    background-color: #F8F6F1;
+    padding: 45px 5%;
+    color: #171512;
+}
 
-/* FOOTER */
+/* HEADER */
+.moments-header {
+    display: block;
+    width: 100%;
+    min-height: 0;
+    padding: 0;
+    background: transparent;
+    text-align: center;
+    margin-bottom: 30px;
+}
 
+.moments-header h2 {
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.moments-header p {
+    font-size: 20px;
+    margin: 0;
+}
+
+/* billede galleri */
+.moments-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px 5%;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+.moments-gallery figure {
+    margin: 0;
+}
+
+.moments-gallery img {
+    width: 100%;
+    aspect-ratio: 3 / 3.4;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+.moments-gallery figcaption {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.moments-gallery figcaption strong {
+    display: block;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.moments-gallery figcaption p {
+    margin: 0;
+    font-size: 15px;
+}
+
+.moments-footer {
+    text-align: center;
+    border-top: 1px solid #D8D0C5;
+    margin-top: 25px;
+    padding-top: 25px;
+}
+
+.moments-button {
+    display: inline-block;
+    width: 350px;
+    max-width: 90%;
+    box-sizing: border-box;
+    background-color: transparent;
+    color: #403D38;
+    text-decoration: none;
+    border: 1px solid #806B56;
+    padding: 30px 22px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 300;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.moments-button:hover {
+    background-color: #EDE8E0;
+}
+
+.moments-footer p {
+    font-size: 19px;
+    margin-top: 15px;
+}
+
+/* Footer starter her */
 .site-footer {
     width: 92%;
     margin: 60px auto 0;
-    padding: 35px 8% 20px;
+    padding: 60px 8% 20px;
     background-color: #66513f;
     color: #f5f0e8;
 }
-
-/* Logo */
-
+/* Footer logo */
 .footer-logo {
     display: flex;
     justify-content: center;
-    margin-bottom: 30px;
+    align-items: center;
+    margin-bottom: 55px;
 }
 
 .footer-logo img {
@@ -959,32 +1071,25 @@ margin:0;
     height: auto;
 }
 
-/* Vandrette linjer */
-
 .footer-line {
     border: none;
     border-top: 1px solid #c9bbaa;
-    margin: 25px 0 35px;
+    margin: 0 0 55px;
 }
-
-/* Navigation */
 
 .footer-navigation {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 30px;
-    margin: 0;
+    margin: 0 0 75px;
 }
-
-/* Overskrifter */
 
 .footer-navigation h2 {
-    font-size: 15px;
-    font-weight: normal;
-    margin: 0 0 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 23px;
+    font-weight: 400;
+    margin: 0 0 8px;
 }
-
-/* Links */
 
 .footer-navigation ul {
     list-style: none;
@@ -993,20 +1098,28 @@ margin:0;
 }
 
 .footer-navigation li {
-    margin-bottom: 5px;
+    margin-bottom: 3px;
 }
 
 .footer-navigation a {
-    color: #e2d9ce;
+    display: inline;
+    color: #f5f0e8;
     text-decoration: none;
-    font-size: 13px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    word-spacing: normal;
 }
 
 .footer-navigation a:hover {
-    color: white;
     text-decoration: underline;
 }
 
+.footer-cvr {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+}
 
 
 

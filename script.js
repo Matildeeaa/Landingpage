@@ -47,3 +47,42 @@ farveKnapper.forEach(knap => {
 
 });
 
+// Farvevalg på højttaler 
+// Finder alle farveknapperne
+const buttons = document.querySelectorAll(".farve");
+
+// Finder højttalerbilledet
+const speaker = document.querySelector("#speaker");
+
+// Finder teksten med farvenavnet
+const colorName = document.querySelector("#color-name");
+
+// Gør alle farveknapperne klikbare
+buttons.forEach(button => {
+
+  button.addEventListener("click", () => {
+
+    // Fjerner markeringen fra alle cirkler
+    buttons.forEach(btn => {
+      btn.classList.remove("active");
+      btn.setAttribute("aria-pressed", "false");
+    });
+
+    // Markerer den valgte cirkel
+    button.classList.add("active");
+    button.setAttribute("aria-pressed", "true");
+
+    // Skifter højttalerbilledet
+    speaker.src = button.dataset.image;
+
+    // Skifter farvenavnet
+    colorName.textContent = button.dataset.name;
+
+    // Opdaterer billedets beskrivelse
+    speaker.alt = "Lumina One i " + button.dataset.name;
+
+  });
+
+});
+
+
