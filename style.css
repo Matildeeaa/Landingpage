@@ -1122,5 +1122,34 @@ margin:0;
 }
 
 
+/* Computer-stil */
+.hero {
+    min-height: 650px;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    main,
+    .landingpage {
+        padding: 0 30px;
+    }
+}
+
+/* Mobil */
+@media (max-width: 700px) {
+    main,
+    .landingpage {
+        padding: 0 16px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .app-intro,
+    .stemning-sektion {
+        grid-template-columns: 1fr;
+    }
+}
 
 
